@@ -14,21 +14,33 @@
 
 \<!-- ================= ABOUT ME ================= -->
 
-## 💫 About Me
+💫 About Me
 
-\<img align="right" alt="Coding" width="180" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
+<img align="right" alt="Coding" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 👩‍💻 **Name:** Adeena Khan
-- 🎓 **Education:** BS Computer Science
-- 🏛️ **University:** University of Management & Technology (UMT), Lahore
-- 💻 **Role:** Aspiring Full-Stack Developer
-- 🌱 **Currently learning:** Advanced JavaScript, React.js & Backend Development
-- 🔭 **Currently working on:** Web Development & Machine Learning Projects
-- 🤝 **Looking to collaborate on:** React.js, Web Development & Open-Source Projects
-- 🛠️ **Looking for help with:** API Integration, Backend Development & Database Management
-- 💬 **Ask me about:** C++, SQL, HTML, CSS, JavaScript & React.js
-- 🎯 **Goal:** Build innovative and user-friendly software solutions
-- ⚡ **Fun fact:** I love combining creativity with technology and transforming ideas into interactive digital experiences!
+👩‍💻 Name: Adeena Khan
+
+🎓 Education: BS Computer Science
+
+🏛️ University: University of Management & Technology (UMT), Lahore
+
+💻 Role: Aspiring Full-Stack Developer
+
+🌱 Currently learning: Advanced JavaScript, React.js & Backend Development
+
+🔭 Currently working on: Web Development & Machine Learning Projects
+
+🤝 Looking to collaborate on: React.js, Web Development & Open-Source Projects
+
+🛠️ Looking for help with: API Integration, Backend Development & Database Management
+
+💬 Ask me about: C++, SQL, HTML, CSS, JavaScript & React.js
+
+🎯 Goal: Build innovative and user-friendly software solutions
+
+⚡ Fun fact: I love combining creativity with technology!
+
+<br clear="right"/>
 
 \<br clear="right"/>
 
