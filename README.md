@@ -1,5 +1,9 @@
-[README (1).md](https://github.com/user-attachments/files/36999937/README.1.md)
+[README (2).md](https://github.com/user-attachments/files/37000044/README.2.md)
 <!-- ================= HEADER ================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF61F6&height=180&section=header&text=Adeena%20Khan&fontColor=ffffff&fontSize=42" alt="Header banner" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Adeena Khan</h1>
 
@@ -10,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" alt="Header banner" />
+  <img src="https://komarev.com/ghpvc/?username=Adeenakhan164&label=Profile%20views&color=BC6FF1&style=flat" alt="Profile views" />
 </p>
 
 ---
@@ -87,23 +91,32 @@
 
 ## 🚀 Featured Projects
 
-### 🏛️ Architectural Portfolio Website
-
-A modern and interactive platform showcasing architectural designs, interior concepts, and professional services in a structured and visually appealing way.
-
-**Technologies:** JavaScript, HTML, CSS, React.js
-
-### 🤖 Interactive ML Dashboard
-
-A machine learning dashboard that allows users to upload datasets, train machine learning models, and visualize results through interactive charts.
-
-**Technologies:** Python, Streamlit, Scikit-learn, Plotly
-
-### 📚 Library Management System
-
-A database-based application designed to manage library records, books, and related operations.
-
-**Technologies:** SQL, Database Management
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🏟️ Arcano (in progress)</h3>
+<p>AI-enabled sports facility discovery and booking platform.</p>
+<p><b>React</b></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏛️ Architectural Portfolio</h3>
+<p>A modern showcase of architectural designs, interiors and services.</p>
+<p><b>HTML · CSS · JavaScript · React</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 Interactive ML Dashboard</h3>
+<p>Upload datasets, train models and explore results in interactive charts.</p>
+<p><b>Python · Streamlit · Scikit-learn · Plotly</b></p>
+</td>
+<td width="50%" valign="top">
+<h3>📚 Library Management System</h3>
+<p>Manages library records, books and related operations.</p>
+<p><b>SQL</b></p>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -117,13 +130,7 @@ A database-based application designed to manage library records, books, and rela
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adeenakhan164&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adeenakhan164&theme=radical&no-frame=true&row=1&column=6" alt="GitHub trophies" />
+  <img src="https://streak-stats.demolab.com/?user=Adeenakhan164&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## 📈 Contribution Activity
@@ -135,7 +142,7 @@ A database-based application designed to manage library records, books, and rela
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF61F6&height=100&section=footer" alt="Footer banner" />
 </p>
 
 <h3 align="center">💜 Thanks for visiting my profile!</h3>
